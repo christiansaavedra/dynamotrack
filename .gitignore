@@ -1,0 +1,27 @@
+# dependencies
+node_modules
+
+# build outputs
+.next/
+out/
+dist/
+build/
+
+# turborepo
+.turbo
+
+# env files
+.env*
+
+# misc
+.DS_Store
+*.pem
+*.swp
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# personal notes, not for the repo
+CONTEXT.md
